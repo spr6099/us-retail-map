@@ -1,0 +1,9 @@
+backend & frontend 
+----------------------
+npm install
+npm run dev
+
+
+
+frontend
+env: VITE_GOOGLE_MAPS_API_KEY=AIzaSyDAnh7rtiiJWBSiT6f6eZit0qce9GNP0bc
